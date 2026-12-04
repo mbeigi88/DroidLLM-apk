@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-04",
+  "catalog_url": "https://raw.githubusercontent.com/mbeigi88/droidLLM-market/main/models.json",
+  "models": [
+    {
+      "id": "ternary-bonsai-2-2b-pq2_0",
+      "name": "Ternary-Bonsai-2-2B — PQ2_0",
+      "description": "مدل ترنری بونسای با فرمت اختصاصی Prism (گروه ۱۲۸). سریع‌ترین گزینه روی CPU؛ کرنل‌های repack فورک Prism روی این فرمت کار می‌کنند. در بنچمارک گوشی: ۲۳ توکن در ثانیه دیکد.",
+      "size_bytes": 517312992,
+      "sha256": "d5f01a4ecaf49239653308ee732ad1a0c5f802c0ddb997549fc7b694c8b45928",
+      "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/main/Ternary-Bonsai-2-2B-PQ2_0.gguf?download=true",
+      "quantization": "PQ2_0",
+      "engine": "prism",
+      "accel": "cpu",
+      "n_ctx": 2048,
+      "min_app_version": "1.0",
+      "recommended": true,
+      "note": "پیشنهاد شده برای گوشی"
+    },
+    {
+      "id": "ternary-bonsai-2-2b-q2_0",
+      "name": "Ternary-Bonsai-2-2B — Q2_0",
+      "description": "همان وزن‌ها با فرمت Q2_0 معمولی (گروه ۶۴). هیچ کرنل سریعی روی این فرمت کار نمی‌کند؛ فقط برای سازگاری نگه داشته شده است.",
+      "size_bytes": 546689504,
+      "sha256": "c2893fa6f951daee8b7263d5f49b455e57989ef56417a22125b03566dc560650",
+      "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/main/Ternary-Bonsai-2-2B-Q2_0.gguf?download=true",
+      "quantization": "Q2_0",
+      "engine": "prism",
+      "accel": "cpu",
+      "n_ctx": 2048,
+      "min_app_version": "1.0",
+      "recommended": false,
+      "note": "کندتر از PQ2_0 — دانلود نکنید مگر برای تست"
+    },
+    {
+      "id": "ternary-bonsai-2-2b-ptq1_0",
+      "name": "Ternary-Bonsai-2-2B — PTQ1_0",
+      "description": "نسخه ۱ بیتی ترنری؛ کوچک‌ترین فایل. فورک Prism فقط یک کرنل generic برای آن دارد (بدون NEON و repack) و کیفیت آن پایین‌تر از PQ2_0 است.",
+      "size_bytes": 429183456,
+      "sha256": "36061ad406df8a4903a6db005be350c50fabfaf717f9ef0acf4b76adcd9929fa",
+      "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/main/Ternary-Bonsai-2-2B-PTQ1_0.gguf?download=true",
+      "quantization": "PTQ1_0",
+      "engine": "prism",
+      "accel": "cpu",
+      "n_ctx": 2048,
+      "min_app_version": "1.0",
+      "recommended": false,
+      "note": "تجربی — کرنل سریع ندارد"
+    }
+  ]
+}
