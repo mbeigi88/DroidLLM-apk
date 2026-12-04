@@ -16,7 +16,8 @@
       "n_ctx": 2048,
       "min_app_version": "1.0",
       "recommended": true,
-      "note": "Recommended for phones"
+      "note": "Recommended for phones",
+      "supports_thinking": true
     },
     {
       "id": "ternary-bonsai-2-4b-pq2_0",
@@ -31,7 +32,8 @@
       "n_ctx": 2048,
       "min_app_version": "1.0",
       "recommended": false,
-      "note": "Larger model — slower on phones"
+      "note": "Larger model — slower on phones",
+      "supports_thinking": true
     }
   ]
 }
