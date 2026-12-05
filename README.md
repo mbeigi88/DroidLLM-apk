@@ -41,7 +41,7 @@ Screenshot coming soon.
 
 ### Server
 
-Screenshot coming soon.
+![Server](docs/screenshots/server.png)
 
 ### Telemetry
 
