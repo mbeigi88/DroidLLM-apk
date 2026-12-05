@@ -6,7 +6,7 @@ This build ships with the **2B PQ2 model** (Ternary-Bonsai-2-2B), which runs fas
 
 ## Install
 
-1. Go to the [Releases page](https://github.com/mbeigi88/droidLLM-market/releases) and download the latest APK.
+1. Go to the [Releases page](https://github.com/mbeigi88/DroidLLM-apk/releases) and download the latest APK.
 2. Open the APK on your Android phone and install it. (You may need to allow installing apps from your browser or file manager.)
 
 ## Get the model
@@ -27,7 +27,7 @@ Open the **Playground** tab and start chatting. Everything runs locally on your 
 
 ### Playground
 
-![Playground](docs/screenshots/playground.png)
+Screenshot coming soon.
 
 ### Parameters
 
