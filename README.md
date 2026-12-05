@@ -19,15 +19,13 @@ This build ships with the **2B PQ2 model** (Ternary-Bonsai-2-2B), which runs fas
 
 Open the **Playground** tab and start chatting. Everything runs locally on your device.
 
-## Coming soon
-
-**GGUF import** — you will be able to load your own GGUF models directly into the app.
+You can also load your own GGUF models with **Import GGUF** in the Runtime tab.
 
 ## Screenshots
 
 ### Playground
 
-Screenshot coming soon.
+![Playground](docs/screenshots/playground.png)
 
 ### Parameters
 
@@ -39,11 +37,15 @@ Screenshot coming soon.
 
 ### Runtime
 
-Screenshot coming soon.
+![Runtime](docs/screenshots/runtime.png)
 
 ### Server
 
 Screenshot coming soon.
+
+### Telemetry
+
+![Telemetry](docs/screenshots/telemetry.png)
 
 ### Diagnostics
 
