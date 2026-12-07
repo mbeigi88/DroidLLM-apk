@@ -66,3 +66,9 @@ Screenshot coming soon.
 ---
 
 For developers: this repo also hosts the model catalog (`models.json`) that the app fetches to list available models.
+
+## Contact 📬
+
+Questions or feedback? Reach out:
+
+📧 robamad1396@gmail.com
