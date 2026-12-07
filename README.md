@@ -4,6 +4,16 @@ DroidLLM is an on-device LLM app for Android. It runs a language model entirely 
 
 This build ships with the **2B PQ2 model** (Ternary-Bonsai-2-2B), which runs fast on-device with high token speed.
 
+## Performance
+
+Decode speed on a phone (tokens per second):
+
+| Model | Where | Decode |
+| --- | --- | --- |
+| Ternary-Bonsai-2-2B (PQ2) | DroidLLM (this app) | 32 tok/s |
+| Qwen 3.5 2B | On mobile | 8 tok/s |
+
+
 ## Install
 
 1. Go to the [Releases page](https://github.com/mbeigi88/DroidLLM-apk/releases) and download the latest APK.
