@@ -2,7 +2,7 @@
 
 DroidLLM is an on-device LLM app for Android. It runs a language model entirely on your phone — no server, no account, and no internet connection needed for chatting.
 
-This build ships with the **2B PQ2 model** (Ternary-Bonsai-2-2B), which runs fast on-device with high token speed.
+This build ships with the **2B PQ2 model** (Ternary-Bonsai-2-2B), which runs fast on-device with high token speed. Inference uses only the **PrismML Core** on **ARM64 NEON**.
 
 ## Performance ⚡
 

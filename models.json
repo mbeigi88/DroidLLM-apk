@@ -1,18 +1,16 @@
 {
   "version": 1,
   "updated_at": "2026-12-05",
-  "catalog_url": "https://raw.githubusercontent.com/mbeigi88/droidLLM-market/main/models.json",
+  "catalog_url": "https://raw.githubusercontent.com/mbeigi88/DroidLLM-apk/main/models.json",
   "models": [
     {
       "id": "ternary-bonsai-2-2b-pq2_0",
       "name": "Ternary-Bonsai-2-2B — PQ2_0",
-      "description": "Bonsai ternary model in the Prism-private format (group 128). Fastest option on CPU; the Prism fork's repack kernels work on this format. Phone benchmark: 23 tokens/sec decode.",
+      "description": "Bonsai ternary model in the Prism-private format (group 128). Fastest option on NEON; the Prism fork's repack kernels work on this format. Phone benchmark: 23 tokens/sec decode.",
       "size_bytes": 517312992,
       "sha256": "d5f01a4ecaf49239653308ee732ad1a0c5f802c0ddb997549fc7b694c8b45928",
       "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/main/Ternary-Bonsai-2-2B-PQ2_0.gguf?download=true",
       "quantization": "PQ2_0",
-      "engine": "prism",
-      "accel": "cpu",
       "n_ctx": 4096,
       "min_app_version": "1.0",
       "recommended": true,
