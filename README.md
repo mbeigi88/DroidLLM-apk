@@ -11,6 +11,7 @@ Decode speed on a phone (tokens per second):
 | Model | Where | Decode |
 | --- | --- | --- |
 | Ternary-Bonsai-2-2B (PQ2) | DroidLLM (this app) | **32 tok/s** 🚀 |
+| Ternary-Bonsai-2-2B (PQ2) | Galaxy S25 Ultra — DroidLLM (previous version, user-measured) | **56 tok/s** 🚀 |
 | Qwen 3.5 2B | On mobile | 8 tok/s |
 
 **DroidLLM is 4× faster than Qwen 3.5 2B on mobile — that's 300% faster! 🔥**
